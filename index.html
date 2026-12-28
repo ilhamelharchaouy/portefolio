@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#050b16" />
+    <meta name="author" content="Ilham Elharchaouy" />
+    <title>Ilham Elharchaouy — Développeuse Full Stack & ServiceNow</title>
+    <meta name="description" content="Portfolio professionnel d'Ilham Elharchaouy, développeuse Full Stack (Java, Spring Boot, Angular, Laravel) et certifiée ServiceNow CSA." />
+    <meta property="og:title" content="Ilham Elharchaouy — Développeuse Full Stack & ServiceNow" />
+    <meta property="og:description" content="Découvrez le parcours, les compétences, les projets et les expériences d'Ilham Elharchaouy." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+          var lang = localStorage.getItem('portfolio-lang');
+          if (lang === 'en' || lang === 'fr') {
+            document.documentElement.lang = lang;
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

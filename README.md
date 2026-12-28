@@ -1,11 +1,31 @@
-<div align="center">
+# Portfolio — Ilham Elharchaouy
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Portfolio professionnel bilingue (**Français / Anglais**) avec mode **clair / sombre**, présentant le parcours, les compétences, les projets, les expériences, les formations, les certifications et les coordonnées d’Ilham Elharchaouy.
 
-  <h1>Built with AI Studio</h2>
+## Déploiement sur Vercel
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Ce projet est prêt pour un déploiement statique immédiat sur Vercel (`vercel.json` inclus).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. Poussez ce dépôt sur **GitHub**.
+2. Connectez-vous sur [Vercel](https://vercel.com) et cliquez sur **Add New → Project**.
+3. Importez le dépôt GitHub.
+4. Vérifiez les réglages (détectés automatiquement via `vercel.json`) :
+   - **Framework Preset** : `Vite`
+   - **Build Command** : `npm run build`
+   - **Output Directory** : `dist`
+5. Aucune variable d’environnement n’est requise. Cliquez sur **Deploy**.
 
-</div>
+## Personnalisation rapide
+
+- **Textes, langues, liens LinkedIn / GitHub et projets** : `src/data/portfolio.ts`
+- **CV PDF téléchargeable** : remplacez le fichier dans `public/assets/aistudio/` et mettez à jour `cvUrl` dans `src/data/portfolio.ts` si son nom change.
+- **Favicon** : `public/favicon.svg`
+
+## Commandes locales
+
+```bash
+npm install
+npm run dev      # Développement local
+npm run lint     # Vérification TypeScript
+npm run build    # Build de production dans dist/
+```
